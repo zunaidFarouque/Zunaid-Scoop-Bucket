@@ -37,6 +37,12 @@ Replace `<manifest-name>` with the JSON filename in [`bucket/`](bucket/) without
    scoop install zunaid-scoop-bucket/taskbarmediacontrols-plus
    ```
 
+4. **brightness-tray** — Tiny Rust/Win32 Windows tray brightness control (DDC/CI, WMI, software dimming) with per-display ranges, unison linking, 4-point curve calibration, color checker helper, and time-of-day schedules ([Universal-Monitor-Brightness-control](https://github.com/zunaidFarouque/Universal-Monitor-Brightness-control)).
+
+   ```pwsh
+   scoop install zunaid-scoop-bucket/brightness-tray
+   ```
+
 #### Other packages
 
 There are also several other useful packages maintained in this bucket that were not originally created by me:
