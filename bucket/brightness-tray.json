@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "description": "Tiny Windows tray app to control brightness of every monitor (DDC/CI, WMI, software dimming) with per-display ranges, unison linking, 4-point curve calibration & schedules.",
     "homepage": "https://github.com/zunaidFarouque/Universal-Monitor-Brightness-control",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zunaidFarouque/Universal-Monitor-Brightness-control/releases/download/v1.2.1/BrightnessTray-v1.2.1-portable.zip",
-            "hash": "a45e1b2838ce7133408f23b30dd19a18c700e83f8f0e2eed0e4d9e06725e65fc"
+            "url": "https://github.com/zunaidFarouque/Universal-Monitor-Brightness-control/releases/download/v1.2.2/BrightnessTray-v1.2.2-portable.zip",
+            "hash": "3c0e30d17ad92f22d47eea7fae27feb93566cf50d1fb3605ce57a986d88425c2"
         }
     },
     "bin": [
